@@ -1,0 +1,12 @@
+name: Feature or Importer Request
+description: Request an importer enhancement, CLI output format, or protocol capability
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What workflow or importer would help your team?
+      placeholder: "e.g., Insomnia v4 export import, Bruno .bru importer, GraphQL schema introspection"
+    validations:
+      required: true

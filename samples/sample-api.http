@@ -1,0 +1,14 @@
+@baseUrl = https://api.example.invalid
+@apiToken = {{vault:api_token}}
+
+### Health Check
+# @expect status == 200
+GET {{baseUrl}}/v1/health
+Accept: application/json
+
+### Get Order by ID
+# @expect status == 200
+# @expect json $.order.currency == "EUR"
+GET {{baseUrl}}/v2/orders/ord_8421
+Accept: application/json
+Authorization: Bearer {{apiToken}}

@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report an importer, HTTP runner, vault, or Webview issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: editor
+    attributes:
+      label: Editor & OS
+      placeholder: "e.g., VS Code 1.96 / Cursor / Windsurf / VSCodium on macOS/Linux/WSL2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction Steps
+      description: Provide sanitized/synthetic sample input only — NEVER paste real API keys, cookies, or tokens!
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true

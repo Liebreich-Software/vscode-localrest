@@ -1,0 +1,36 @@
+{
+  "schema": "localrest-collection-v1",
+  "name": "Sample Billing API (Synthetic)",
+  "variables": [
+    { "key": "baseUrl", "value": "https://api.example.invalid", "secret": false },
+    { "key": "apiToken", "value": "{{vault:api_token}}", "secret": true }
+  ],
+  "requests": [
+    {
+      "id": "req-health-001",
+      "name": "Health Check",
+      "method": "GET",
+      "url": "{{baseUrl}}/v1/health",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "assertions": [
+        { "type": "status", "op": "==", "expected": 200 }
+      ]
+    },
+    {
+      "id": "req-order-002",
+      "name": "Get Order by ID",
+      "method": "GET",
+      "url": "{{baseUrl}}/v2/orders/ord_8421",
+      "headers": {
+        "Accept": "application/json",
+        "Authorization": "Bearer {{apiToken}}"
+      },
+      "assertions": [
+        { "type": "status", "op": "==", "expected": 200 },
+        { "type": "json", "path": "$.order.currency", "op": "==", "expected": "EUR" }
+      ]
+    }
+  ]
+}

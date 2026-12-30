@@ -1,0 +1,35 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Sample Billing API (Synthetic)",
+  "dateExported": "2026-12-30T00:00:00.000Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "req-health-001",
+      "name": "Health Check",
+      "url": "https://api.example.invalid/v1/health",
+      "method": "GET",
+      "headers": [
+        { "name": "Accept", "value": "application/json" }
+      ],
+      "tests": [
+        { "type": "res-code", "custom": "", "action": "equal", "value": "200" }
+      ]
+    },
+    {
+      "_id": "req-order-002",
+      "name": "Get Order by ID",
+      "url": "https://api.example.invalid/v2/orders/ord_8421",
+      "method": "GET",
+      "headers": [
+        { "name": "Accept", "value": "application/json" },
+        { "name": "Authorization", "value": "Bearer {{vault:api_token}}" }
+      ],
+      "tests": [
+        { "type": "res-code", "custom": "", "action": "equal", "value": "200" },
+        { "type": "json-query", "custom": "json.order.currency", "action": "equal", "value": "EUR" }
+      ]
+    }
+  ]
+}
