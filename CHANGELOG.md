@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 — 2026-12-31 (SARIF / Receipt Canonical URL Fix)
+
+### Fixed
+- **Canonical URL Parity (`src/core/exporters.js`):** Updated `TOOL_INFO_URI` from `https://liebreichsoftware.com/localrest/` (`HTTP 404`) to `https://liebreichsoftware.com/apps/localrest/` (`HTTP 200`) and bumped `TOOL_VERSION` to `"1.0.2"` so SARIF 2.1.0 `informationUri`/`helpUri` and run receipts resolve cleanly.
+
 ## 1.0.1 — 2026-12-30 (Production Key-Pinned Release)
 
 ### Changed
