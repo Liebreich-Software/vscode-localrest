@@ -16,13 +16,13 @@ Built for developers leaving forced-login REST clients across **VS Code, Cursor,
 
 ## Install Now (1 Command — Free Forever Local Core)
 
-Download the verified `v1.0.0` `.vsix` package directly from [GitHub Releases](https://github.com/Liebreich-Software/vscode-localrest/releases/tag/v1.0.0) (works in **VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH**):
+Download the verified `v1.0.1` `.vsix` package directly from [GitHub Releases](https://github.com/Liebreich-Software/vscode-localrest/releases/tag/v1.0.1) (works in **VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH**):
 
 ```bash
-curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.0/liebreich-localrest-1.0.0.vsix
-curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.0/SHA256SUMS.txt
+curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.1/liebreich-localrest-1.0.1.vsix
+curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.1/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt
-code --install-extension liebreich-localrest-1.0.0.vsix
+code --install-extension liebreich-localrest-1.0.1.vsix
 ```
 
 *(Replace `code` with `cursor`, `windsurf`, or `codium` for your editor. Zero login, zero telemetry.)*
@@ -56,13 +56,13 @@ code --install-extension liebreich-localrest-1.0.0.vsix
 
 ## Pricing (Still Zero Cloud Account!)
 
-Payments are processed via **Paddle (Merchant of Record)** with global VAT/sales-tax invoicing. Paid features unlock via an **offline Ed25519-signed JWT license key** verified locally — **zero login, zero phone-home**.
+Instant self-serve checkout via **Stripe** at [liebreichsoftware.com/apps/localrest/#pricing](https://liebreichsoftware.com/apps/localrest/#pricing) (final EUR prices under German `§ 19 UStG`, no VAT charged, zero auto-renewal). Paid features unlock immediately in `v1.0.1` via an **offline Ed25519-signed `EdDSA` JWT license key** verified locally against the pinned Liebreich Software public key (`vscodeKid: fd8daa08e0f15e47`, published at `/api/v1/pro-license/pubkey`) — **zero login, zero phone-home**.
 
 | Tier | Price | Included |
 |---|---|---|
-| **Local (Free Forever)** | **`$0`** | Unlimited Git-native collections, HTTP & GraphQL runner, response inspector, `{{var}}` interpolation + secret redaction, declarative assertions, `.http` export, and 1-click Thunder Client / Postman v2.1 / `.http` / OpenAPI 3.1 importers. |
-| **Team** | **`$7.50 / user / mo`** *(billed yearly `$90/user/yr`)* | Everything in Local + **OpenAPI 3.0/3.1 Contract-Drift Assertions**, **Encrypted Git Secret Vault** (`AES-256-GCM` + `scrypt` `.localrest.vault.json`), **CI Headless Runner** (`localrest-cli` JUnit XML + SARIF 2.1.0 + SHA-256 receipt), and **Request-Chain Regression Diff**. |
-| **Enterprise** | **`$15 / user / mo`** *(billed yearly `$180/user/yr`)* | Everything in Team + Air-gapped org license pack, custom **mTLS client cert profiles**, and **CWE-1236 formula-safe compliance audit CSV**. |
+| **Local (Free Forever)** | **`€0`** | Unlimited Git-native collections, HTTP & GraphQL runner, response inspector, `{{var}}` interpolation + secret redaction, declarative assertions, `.http` export, and 1-click Thunder Client / Postman v2.1 / `.http` / OpenAPI 3.1 importers. |
+| **Team (1-Year License)** | **`€90 / yr`** *(€7.50/user/mo, final § 19 UStG)* | Everything in Local + **OpenAPI 3.0/3.1 Contract-Drift Assertions**, **Encrypted Git Secret Vault** (`AES-256-GCM` + `scrypt` `.localrest.vault.json`), **CI Headless Runner** (`localrest-cli` JUnit XML + SARIF 2.1.0 + SHA-256 receipt), and **Request-Chain Regression Diff**. |
+| **Enterprise (1-Year License)** | **`€180 / yr`** *(€15/user/mo, final § 19 UStG)* | Everything in Team + Air-gapped org license pack, custom **mTLS client cert profiles**, and **CWE-1236 formula-safe compliance audit CSV**. |
 
 ---
 
