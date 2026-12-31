@@ -1,4 +1,4 @@
-# Liebreich LocalREST — Zero-Login Git-Native API Client (VS Code / Cursor / Windsurf / Open VSX)
+# Liebreich LocalREST — Zero-Login Git-Native API Client (VS Code / Cursor / Windsurf / VSCodium `.vsix`)
 
 <p align="center">
   <img src="marketplace/icon-256x256.png" alt="Liebreich LocalREST" width="96" />
@@ -16,13 +16,13 @@ Built for developers leaving forced-login REST clients across **VS Code, Cursor,
 
 ## Install Now (1 Command — Free Forever Local Core)
 
-Download the verified `v1.0.1` `.vsix` package directly from [GitHub Releases](https://github.com/Liebreich-Software/vscode-localrest/releases/tag/v1.0.1) (works in **VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH**):
+Download the verified `v1.0.2` `.vsix` package directly from [GitHub Releases](https://github.com/Liebreich-Software/vscode-localrest/releases/tag/v1.0.2) (works in **VS Code, Cursor, Windsurf, VSCodium, WSL & Remote-SSH**):
 
 ```bash
-curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.1/liebreich-localrest-1.0.1.vsix
-curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.1/SHA256SUMS.txt
+curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.2/liebreich-localrest-1.0.2.vsix
+curl -fsSLO https://github.com/Liebreich-Software/vscode-localrest/releases/download/v1.0.2/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt
-code --install-extension liebreich-localrest-1.0.1.vsix
+code --install-extension liebreich-localrest-1.0.2.vsix
 ```
 
 *(Replace `code` with `cursor`, `windsurf`, or `codium` for your editor. Zero login, zero telemetry.)*
@@ -56,7 +56,7 @@ code --install-extension liebreich-localrest-1.0.1.vsix
 
 ## Pricing (Still Zero Cloud Account!)
 
-Instant self-serve checkout via **Stripe** at [liebreichsoftware.com/apps/localrest/#pricing](https://liebreichsoftware.com/apps/localrest/#pricing) (final EUR prices under German `§ 19 UStG`, no VAT charged, zero auto-renewal). Paid features unlock immediately in `v1.0.1` via an **offline Ed25519-signed `EdDSA` JWT license key** verified locally against the pinned Liebreich Software public key (`vscodeKid: fd8daa08e0f15e47`, published at `/api/v1/pro-license/pubkey`) — **zero login, zero phone-home**.
+Instant self-serve checkout via **Stripe** at [liebreichsoftware.com/apps/localrest/#pricing](https://liebreichsoftware.com/apps/localrest/#pricing) (final EUR prices under German `§ 19 UStG`, no VAT charged, zero auto-renewal). Paid features unlock immediately in `v1.0.2` via an **offline Ed25519-signed `EdDSA` JWT license key** verified locally against the pinned Liebreich Software public key (`vscodeKid: fd8daa08e0f15e47`, published at `/api/v1/pro-license/pubkey`) — **zero login, zero phone-home**.
 
 | Tier | Price | Included |
 |---|---|---|
