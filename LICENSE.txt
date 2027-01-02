@@ -1,0 +1,21 @@
+Liebreich Software End User License Summary (VS Code & Open VSX Extension)
+Copyright (c) 2026 Liebreich Software. All rights reserved.
+
+1. Free Local Core (Perpetual, Zero-Login):
+   You may install and use all local Git-native API client features — unlimited
+   collections, HTTP/GraphQL execution, response inspection, environment interpolation,
+   secret redaction, declarative assertions, .http export, and 1-click importers
+   (Thunder Client, Postman v2.1, .http/.rest, OpenAPI 3.0/3.1) — free of charge for
+   personal and commercial use, with zero cloud account, zero login, and zero telemetry.
+
+2. Optional Team & Enterprise Packs (Offline Ed25519 License Key):
+   OpenAPI 3.0/3.1 contract-drift validation, encrypted Git secret vault
+   (.localrest.vault.json), CI runner exports (JUnit XML, SARIF 2.1.0, SHA-256 receipts),
+   and request-chain regression diff require a valid offline Team or Enterprise key.
+   Custom mTLS client certificate profiles and CWE-1236 safe audit CSV export require
+   an Enterprise key. Keys are purchased via Paddle MoR and verified strictly offline.
+
+3. Disclaimer:
+   Provided "AS IS" without warranty of any kind. Users are responsible for complying
+   with target API terms and local security policies when running HTTP requests.
+   Full terms: https://liebreichsoftware.com/terms.html
